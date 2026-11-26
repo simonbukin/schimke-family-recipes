@@ -32,7 +32,7 @@ cookware:
 steps:
   - "Sauté the chopped bacon in a saucepan over medium heat."
   - "Add the chopped red onion and sauté until translucent."
-  - "Add the chopped green onion, red wine vinegar, apple cider vinegar, and brown sugar to the bacon mixture."
+  - "Add the chopped green apple, red wine vinegar, apple cider vinegar, and brown sugar to the bacon mixture."
   - "Slice the red cabbage into strips and place them in a large pot."
   - "Pour the bacon mixture into the pot with the red cabbage."
   - "Reduce the mixture over medium heat."
